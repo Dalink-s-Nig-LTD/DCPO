@@ -52,7 +52,7 @@ export default function Landing() {
             <img 
               src={landingHero} 
               alt="Professional Business" 
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/95 via-primary/90 to-accent/85" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(255,255,255,0.1),transparent_50%)]" />
@@ -87,7 +87,7 @@ export default function Landing() {
                 <span className="font-semibold"> digital trust</span>.
               </p>
               
-              <div className="flex flex-col sm:flex-row gap-6 justify-center pt-6">
+              <div className="flex justify-center pt-6">
                 <Link to="/resources/assessment" className="animate-fade-in" style={{animationDelay: '0.2s'}}>
                   <Button 
                     size="lg" 
@@ -95,16 +95,6 @@ export default function Landing() {
                   >
                     <Phone className="mr-2 h-6 w-6 group-hover:rotate-12 transition-transform" />
                     👉 Get Free Compliance Assessment
-                  </Button>
-                </Link>
-                <Link to="/resources/checklist" className="animate-fade-in" style={{animationDelay: '0.4s'}}>
-                  <Button 
-                    variant="outline" 
-                    size="lg" 
-                    className="text-lg px-10 py-7 h-auto border-2 border-white text-white hover:bg-white hover:text-primary transition-all duration-300 group"
-                  >
-                    <Download className="mr-2 h-6 w-6 group-hover:translate-y-1 transition-transform" />
-                    📄 Download NDPA Checklist
                   </Button>
                 </Link>
               </div>
@@ -134,6 +124,7 @@ export default function Landing() {
             </div>
           </div>
         </section>
+
 
         {/* Authority Block with Premium Cards */}
         <section className="py-24 bg-gradient-to-br from-background via-muted/30 to-background relative">
@@ -412,7 +403,7 @@ export default function Landing() {
               <Link to="/contact" className="hover:text-foreground transition-colors font-medium">Contact</Link>
             </div>
             <div className="text-center md:text-right">
-              <p className="font-medium">Hotline: +234 XXX XXX XXXX | Email: info@dalinks.ng</p>
+              <p className="font-medium">Hotline: +23XXX XXX XXXX6  | Email: info@dalinks.ng</p>
               <p className="text-xs mt-2">© 2025 DALINK'S NIGERIA LTD. All rights reserved.</p>
             </div>
           </div>

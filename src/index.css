@@ -19,16 +19,16 @@ All colors MUST be HSL.
 
     /* NDPA Professional Colors */
     --primary: 217 91% 18%; /* Deep Navy Blue */
-    --primary-foreground: 0 0% 98%;
+    --primary-foreground: 210 40% 98%;
 
-    --secondary: 217 20% 96%;
-    --secondary-foreground: 217 33% 17%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
 
-    --muted: 217 20% 96%;
-    --muted-foreground: 217 10% 50%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
 
     --accent: 184 81% 29%; /* Professional Teal */
-    --accent-foreground: 0 0% 98%;
+    --accent-foreground: 210 40% 98%;
 
     --trust: 142 76% 36%; /* Success Green */
     --trust-foreground: 0 0% 98%;
